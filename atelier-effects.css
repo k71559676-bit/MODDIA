@@ -1,0 +1,51 @@
+/* Atelier / effects layer — only decoration, no changes to layout or AI. */
+[hidden]{display:none!important}
+.fx-silk{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;opacity:.52;contain:strict}
+.fx-silk::before,.fx-silk::after{content:"";position:absolute;inset:-30%;background:repeating-linear-gradient(116deg,transparent 0 9%,#d3b8e64a 12%,#fff9 16%,#bca6d22e 21%,transparent 28%);transform:rotate(-8deg);animation:fxSilk 20s ease-in-out infinite alternate;}
+.fx-silk::after{background:radial-gradient(ellipse at 35% 45%,#fff9,transparent 46%),repeating-linear-gradient(145deg,transparent 0 16%,#f3cbdc55 22%,#fff6 25%,transparent 32%);opacity:.55;animation-duration:27s;animation-direction:alternate-reverse;}
+@keyframes fxSilk{0%{transform:translate3d(-5%,1%,0) rotate(-8deg) scale(1.07)}100%{transform:translate3d(5%,-3%,0) rotate(4deg) scale(1.18)}}
+body:not(.fx-off) .fx-kinetic .fx-word{display:inline-block;animation:fxWord .76s cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--word-index)*65ms)}
+@keyframes fxWord{from{opacity:0;transform:translateY(.55em) rotateX(-24deg)}to{opacity:1;transform:none}}
+.fx-magnetic{translate:var(--mx,0px) var(--my,0px);transition:translate .22s ease-out}
+.fx-depth{transform:perspective(950px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-origin:center;transition:transform .3s ease-out;transform-style:preserve-3d}
+.fx-depth .mx-room-art{transform:translateZ(14px);transition:transform .25s}
+.fx-depth.mx-room-spot:hover{transform:perspective(950px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px)!important;}
+.fx-fly{position:fixed;z-index:10000;pointer-events:none;object-fit:contain;filter:drop-shadow(0 12px 12px #51306b44);will-change:transform;}
+.fx-extract{animation:fxExtract .55s ease both!important}
+@keyframes fxExtract{0%{transform:translateY(0) rotate(0)}35%{transform:translateY(-12px) rotate(-5deg) scale(1.07)}100%{transform:none}}
+#fxSelectedThumb{width:48px;height:60px;object-fit:contain;flex:none;background:#fff;border-radius:6px;}
+#atelierSelected .atelier-selected-copy{flex:1;}
+.fx-arrive{animation:fxArrive .65s ease both}
+@keyframes fxArrive{35%{box-shadow:0 0 0 4px #b78bdc65,0 8px 24px #9d76c750}100%{box-shadow:none}}
+.fx-polaroid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:5px 12px;padding:12px 14px 15px;background:#fffdf9;color:#5b436d;border:1px solid #e2d4ec;border-top:none;box-shadow:0 7px 16px #62447115;border-radius:0 0 10px 10px;}
+.fx-polaroid span,.fx-polaroid small{font:700 9px Manrope,system-ui,sans-serif;letter-spacing:.13em;}.fx-polaroid strong{font:600 21px 'Cormorant Garamond',Georgia,serif;}
+.fx-printing #photoPanWrap{animation:fxPrint 1s cubic-bezier(.18,.72,.24,1) both!important;}
+.fx-printing .fx-polaroid{animation:fxPrintLabel .65s .25s both;}
+@keyframes fxPrint{from{clip-path:inset(0 0 100% 0);opacity:.35;translate:0 -12px}to{clip-path:inset(0);opacity:1;translate:0 0}}
+@keyframes fxPrintLabel{from{opacity:0;translate:0 -12px}to{opacity:1;translate:0 0}}
+.fx-flash::after{content:"";position:absolute;inset:0;z-index:12;pointer-events:none;background:#fff9;animation:fxFlash .55s ease-out forwards;}
+@keyframes fxFlash{from{opacity:.72}to{opacity:0}}
+.fx-progress{padding:11px 13px;border:1px solid #dcc9ed;background:#f8f3fc;border-radius:10px;color:#5d4077;}
+.fx-progress-top{display:flex;justify-content:space-between;gap:10px;font-size:10px;font-weight:700;letter-spacing:.12em;}
+.fx-progress-track{height:7px;border-radius:9px;background:#e9def4;margin:10px 0;overflow:hidden;}
+.fx-progress-track i{display:block;width:37%;height:100%;border-radius:9px;background:linear-gradient(90deg,#d7b9e9,#8a61b3,#e1c7a6);animation:fxProgress 1.75s ease-in-out infinite;}
+@keyframes fxProgress{from{transform:translateX(-105%)}to{transform:translateX(280%)}}
+.fx-progress p{font-size:12px;margin:0;line-height:1.45;}
+.fx-progress.fx-complete .fx-progress-track i{animation:none;width:100%;transform:none;background:#8c69b4;}
+.fx-progress.fx-error .fx-progress-track i{animation:none;width:100%;transform:none;background:#b18c8c;}
+.fx-mouth{transform-box:fill-box;transform-origin:center;}.fx-speaking .fx-mouth{animation:fxTalk .25s ease-in-out infinite alternate;}
+@keyframes fxTalk{from{transform:scaleY(.72)}to{transform:scaleY(2.05)}}
+.fx-point-arm{opacity:0;transition:opacity .2s;}.fx-pointing .fx-point-arm{opacity:1;}
+.fx-guide{outline:2px solid #aa7bd0!important;outline-offset:4px;animation:fxGuide 1.4s ease-in-out 2;}
+@keyframes fxGuide{50%{outline-color:#c9a6e3;box-shadow:0 0 0 5px #b689d329}}
+.fx-bubble-in{animation:fxBubble .38s cubic-bezier(.2,.8,.3,1.2) both;}
+@keyframes fxBubble{from{opacity:0;transform:translateY(6px) scale(.96)}to{opacity:1;transform:none}}
+.fx-reveal{animation:fxSection .7s cubic-bezier(.2,.7,.25,1) both;}
+@keyframes fxSection{from{opacity:.45;translate:0 18px}to{opacity:1;translate:0 0}}
+.fx-transition{animation:fxCinema .65s ease-out both;}
+@keyframes fxCinema{from{opacity:.65;filter:brightness(1.08)}to{opacity:1;filter:none}}
+.fx-entrance-sound{font:600 11px Manrope,system-ui,sans-serif;color:#f4e8fc;border:1px solid #d6b4e66b;border-radius:99px;padding:7px 12px;background:#35243e90;cursor:pointer;margin:3px auto;}
+[data-fx-sound][aria-pressed=true],#fxMotion[aria-pressed=true]{border-color:#9d79c2;}
+@media(max-width:700px){.fx-silk{opacity:.35}.fx-polaroid strong{font-size:17px}.fx-depth{transform:none}.fx-depth .mx-room-art{transform:none}.fx-magnetic{translate:none}.fx-polaroid{padding:9px 11px}.fx-entrance-sound{font-size:10px}}
+body.fx-off .fx-silk::before,body.fx-off .fx-silk::after,body.fx-off .fx-progress-track i{animation:none!important}body.fx-off .fx-progress-track:not(.fx-complete *) i{width:55%}body.fx-off .fx-reveal,body.fx-off .fx-transition,body.fx-off .fx-word,body.fx-off .fx-extract,body.fx-off .fx-arrive,body.fx-off .fx-printing #photoPanWrap,body.fx-off .fx-printing .fx-polaroid,body.fx-off .fx-flash::after,body.fx-off .fx-speaking .fx-mouth,body.fx-off .fx-bubble-in,body.fx-off .fx-guide{animation:none!important;opacity:1;clip-path:none;translate:none}body.fx-off .fx-flash::after,body.fx-off .fx-fly{display:none}body.fx-off .fx-magnetic{translate:none}body.fx-off .fx-depth{transform:none!important}body.fx-off .fx-depth .mx-room-art{transform:none}body.fx-off .atelier-scan i,body.fx-off .atelier-generating .spark-emblem,body.fx-off .mx-room::before,body.fx-off .atelier-scroll-hint span,body.fx-off .atelier-result-controls .btn-primary-modern::after,body.fx-off .atelier-tile:hover img,body.fx-off .catalog-tile:hover .garment-card img,body.fx-off .catalog-tile.has-garment-hanger:hover,body.fx-off .atelier-pop{animation:none!important}
+@media(prefers-reduced-motion:reduce){.fx-silk::before,.fx-silk::after,.fx-word,.fx-reveal,.fx-transition,.fx-extract,.fx-arrive,.fx-printing #photoPanWrap,.fx-polaroid,.fx-flash::after,.fx-speaking .fx-mouth,.fx-bubble-in,.fx-guide,.fx-progress-track i{animation:none!important}.fx-flash::after,.fx-fly{display:none!important}.fx-magnetic{translate:none!important}.fx-depth{transform:none!important}.fx-depth .mx-room-art{transform:none!important}}

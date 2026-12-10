@@ -1,0 +1,21 @@
+/* Maison / editorial abierto: sin tarjetas, arcos, cortinas ni efectos 3D. */
+.maison-edit{position:relative;min-width:0;color:var(--ed-text);padding:12px 0 0}
+.maison-edit-top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--ed-line);padding-bottom:15px;color:var(--ed-accent);font:700 10px/1.5 Manrope,system-ui,sans-serif;letter-spacing:.18em}
+.maison-edit-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);align-items:center;gap:clamp(24px,5vw,84px);padding:clamp(30px,5vw,68px) 0;background:none;border:0;min-width:0}
+.maison-edit-story+.maison-edit-story{border-top:1px solid var(--ed-line)}
+.maison-edit-copy{min-width:0;display:grid;justify-items:start;gap:16px;max-width:440px}
+.maison-edit-index{font:700 10px/1.5 Manrope,system-ui,sans-serif;letter-spacing:.18em;color:var(--ed-accent)}
+.maison-edit-copy h3{font:500 clamp(39px,5vw,76px)/.96 'Cormorant Garamond',Georgia,serif;letter-spacing:-.045em;margin:0;color:var(--ed-text)}
+.maison-edit-copy h3 em{font-weight:500;color:var(--ed-accent)}
+.maison-edit-copy p{font:500 clamp(13px,1.15vw,16px)/1.75 Manrope,system-ui,sans-serif;margin:0;color:var(--ed-muted);max-width:37ch}
+.maison-edit-link{display:inline-flex;align-items:center;gap:22px;padding:8px 0 6px;border-bottom:1px solid #9275a5;color:var(--ed-accent);font:700 12px/1.5 Manrope,system-ui,sans-serif;text-decoration:none;transition:color .22s,border-color .22s;outline-offset:5px}
+.maison-edit-link span{font-size:17px;transition:translate .22s ease}.maison-edit-link:hover{color:#fff;border-color:#fff}.maison-edit-link:hover span{translate:3px -2px}
+.maison-edit-link:focus-visible{outline:2px solid var(--ed-accent)}
+.maison-edit-clothes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:center;justify-items:center;gap:clamp(6px,2vw,26px);min-width:0;background:none;overflow:visible}
+.maison-edit-clothes img{display:block;width:100%;height:clamp(145px,21vw,290px);object-fit:contain;filter:drop-shadow(0 12px 18px #08040d45);animation:none;transform:none}
+.maison-edit-clothes img:nth-child(2){height:clamp(165px,25vw,345px)}
+.maison-fitting-story{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.maison-edit-single{grid-template-columns:minmax(0,1fr)}.maison-edit-single img{width:min(100%,400px);height:clamp(210px,28vw,380px)}
+#elige-prenda{scroll-margin-top:100px}
+@media(max-width:760px){.maison-edit-top{font-size:9px;letter-spacing:.11em}.maison-edit-top span:last-child{text-align:right;max-width:49%}.maison-edit-story,.maison-fitting-story{grid-template-columns:minmax(0,1fr);gap:20px;padding:30px 0}.maison-edit-copy{gap:10px}.maison-edit-copy h3{font-size:clamp(42px,9vw,60px)}.maison-fitting-story .maison-edit-copy{grid-row:1}.maison-edit-clothes img{height:clamp(110px,37vw,220px)}.maison-edit-clothes img:nth-child(2){height:clamp(140px,46vw,260px)}.maison-edit-single img{height:clamp(200px,62vw,320px)}}
+@media(prefers-reduced-motion:reduce){.maison-edit-link,.maison-edit-link span{transition:none}}

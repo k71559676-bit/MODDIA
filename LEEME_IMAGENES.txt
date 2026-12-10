@@ -1,0 +1,6 @@
+ModIA — Catálogo visual
+
+20 imágenes PNG con transparencia real, sin modelos ni fondos.
+Todas están preparadas en lienzos uniformes de 512 x 640 px.
+Las proporciones originales de cada prenda se conservan.
+El sitio las carga desde esta carpeta mediante rutas locales.

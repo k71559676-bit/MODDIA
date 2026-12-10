@@ -1,0 +1,180 @@
+/* ModIA · extensión de experiencia. No sustituye la identidad original. */
+:root{--mx-bg:#fbf8ff;--mx-ink:#31233e;--mx-line:#ddcfe8;--mx-accent:#76509d;--mx-pink:#efdee9;--mx-card:#ffffffd9}
+.mx-section{margin-block:35px 60px;scroll-margin-top:100px;color:var(--mx-ink)}.mx-heading{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-bottom:20px}.mx-heading h2{font:600 clamp(34px,5vw,56px)/1.04 'Cormorant Garamond',Georgia,serif;margin:0;flex-basis:100%}.mx-heading h2 em{color:var(--mx-accent);font-style:normal}.mx-heading p{margin:0;flex:1;min-width:200px}.mx-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mx-section button,.mx-actions button,.mx-palette button,.mx-dialog button,.mx-mascot-tools button,.mx-tile-tools button{border:1px solid var(--mx-line);border-radius:100px;background:var(--mx-card);color:var(--mx-ink);font:600 12px/1.3 Manrope,system-ui,sans-serif;padding:9px 13px;cursor:pointer;transition:background .2s,transform .2s}.mx-section button:hover,.mx-actions button:hover,.mx-dialog button:hover,.mx-tile-tools button:hover{background:var(--mx-pink);transform:translateY(-2px)}.mx-actions button:disabled{opacity:.45;cursor:not-allowed;transform:none}.mx-primary{background:var(--mx-accent)!important;color:white!important;border:0!important}.mx-room{position:relative;min-height:330px;display:grid;grid-template-columns:1.25fr .85fr 1fr;gap:clamp(8px,2vw,32px);align-items:end;padding:60px clamp(12px,4vw,55px) 25px;border-radius:25px;overflow:hidden;background:linear-gradient(0deg,#b99e9b55 0 17%,transparent 17%),repeating-linear-gradient(90deg,#f1e5e8 0 2px,#f9f1ef 2px 120px);box-shadow:inset 0 0 60px #9b79a02b,0 16px 35px #51385f16;border:1px solid #dfcbdc}.mx-room-label{position:absolute;top:16px;left:0;right:0;text-align:center;font:700 13px Georgia;color:#9c7a87;letter-spacing:.25em}.mx-room-spot{display:flex!important;flex-direction:column;align-items:center;gap:8px;border:0!important;border-radius:16px!important;background:#ffffff55!important;padding:12px 8px!important;min-width:0}.mx-room-spot b{font:600 clamp(15px,2vw,22px) Georgia}.mx-room-spot small{font-size:11px}.mx-room-art{width:100%;height:clamp(120px,20vw,215px);position:relative;display:flex;align-items:center;justify-content:center}.mx-rack .mx-room-art{border:3px solid #a98661;border-bottom:0;border-radius:16px 16px 0 0;align-items:flex-start;padding-top:15px}.mx-rack img{width:34%;height:90%;object-fit:contain;filter:drop-shadow(0 5px 5px #62556833)}.mx-mirror .mx-room-art{border:5px double #ac8a6b;max-width:130px;border-radius:70px 70px 8px 8px;background:linear-gradient(130deg,#d6c8e2,#fff 40%,#e2d5e8 42%,#c4b4d1);color:white;font-size:56px}.mx-dressing .mx-room-art{border:3px solid #a98661;max-width:190px;background:linear-gradient(90deg,#6f4b83,#a784ac);border-radius:70px 70px 6px 6px;overflow:hidden}.mx-dressing .mx-room-art i{width:50%;height:100%;background:repeating-linear-gradient(90deg,#9370a8,#bfa2d1 10px,#806094 23px);transition:transform .4s}.mx-dressing:hover i:first-child{transform:translateX(-35%)}.mx-dressing:hover i:last-child{transform:translateX(35%)}.mx-room-spot:hover{box-shadow:0 8px 24px #67467825}
+.mx-mini{width:100px;min-width:0;display:grid;gap:5px;text-align:center;font-size:11px;align-content:start}.mx-mini img{width:100%;height:105px;object-fit:contain;border-radius:10px;background:var(--mx-bg)}.mx-mini button{padding:6px;font-size:11px}
+.catalog-tile:hover .garment-card img{animation:mx-sway .75s ease-in-out 1;transform-origin:50% 5%}@keyframes mx-sway{0%,100%{rotate:0deg}35%{rotate:3deg}70%{rotate:-2deg}}
+.mx-label{font-size:13px;line-height:1.5;margin:8px 0;color:#685378}.mx-result-actions{margin:10px 0}
+.mx-dialog{width:min(760px,94vw);max-height:92vh;overflow:auto;border:1px solid var(--mx-line);border-radius:22px;background:var(--mx-bg);color:var(--mx-ink);padding:20px;box-shadow:0 24px 80px #19102466}.mx-dialog::backdrop{background:#21152caa;backdrop-filter:blur(6px)}.mx-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.mx-dialog-head h3{margin:0;font:700 30px Georgia}.mx-compare{position:relative;height:min(60vh,520px);background:#e9dce9;overflow:hidden;border-radius:14px}.mx-compare img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}.mx-compare img:last-of-type{background:#e9dce9}.mx-compare-line{position:absolute;top:0;bottom:0;width:2px;background:white;box-shadow:0 0 4px #433}.mx-compare-range{width:100%;accent-color:var(--mx-accent);margin:16px 0}
+.mx-mascot-tools{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}.mx-mascot-tools button{font-size:10px;padding:5px 8px}.mx-celebrate .vst-mascot-art{animation:mx-celebrate .65s ease 2}@keyframes mx-celebrate{50%{translate:0 -12px;rotate:-4deg}}
+.mx-volume{display:flex;gap:6px;align-items:center;font-size:12px}.mx-volume input{width:85px;accent-color:var(--mx-accent)}
+.mx-tag{display:block;position:relative;z-index:9;margin:6px auto 0;padding:5px 11px;border:1px solid #c9b1d7;background:#fbf7ff;color:#614578;border-radius:4px 12px 12px 4px;font:600 11px Manrope,system-ui,sans-serif;cursor:pointer}.mx-tag:hover,.mx-tag:focus-visible{background:#e7d5f2}.mx-tag:before{content:'◇ ';color:#9e789d}
+.catalog-tile.has-garment-hanger:hover{animation:mx-pendulum .85s ease-in-out;transform-origin:50% 10px}.catalog-tile.has-garment-hanger:hover .garment-card img{animation:none}.catalog-tile.has-garment-hanger .garment-card.selected img{scale:1.035;transition:scale .25s ease}.mx-rack:hover img:nth-of-type(2){animation:mx-sway .85s ease-in-out;transform-origin:50% 0}
+@keyframes mx-pendulum{0%,100%{rotate:0deg}25%{rotate:2.5deg}60%{rotate:-1.8deg}85%{rotate:.65deg}}
+.mx-rec-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}.mx-rec-list .mx-mini{width:100%;border:1px solid var(--mx-line);padding:8px;border-radius:12px;background:white}.mx-rec-list .mx-mini img{height:135px}.mx-compare-line{pointer-events:none}.mx-compare-line:after{content:'↔';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:white;color:#76509d;border-radius:50%;padding:9px;box-shadow:0 1px 6px #40314b55}.mx-compare-range{height:28px}.mx-dialog p{font-size:13px;line-height:1.5}.mx-mascot-tools button:focus-visible,.mx-tag:focus-visible{outline:2px solid #76509d;outline-offset:2px}
+@media(max-width:650px){.mx-room{padding:48px 7px 12px;gap:4px;min-height:0}.mx-room-spot{padding:7px 3px!important}.mx-room-spot small{font-size:9px}.mx-room-art{height:105px}.mx-heading{gap:8px}.mx-dialog{padding:12px}.mx-rec-list{gap:5px}.mx-rec-list .mx-mini img{height:95px}.mx-mascot-tools button{font-size:9px;padding:5px 7px}}
+@media(prefers-reduced-motion:reduce){.mx-section *, .mx-celebrate .vst-mascot-art,.catalog-tile.has-garment-hanger:hover,.catalog-tile:hover .garment-card img{animation:none!important;transition:none!important}}
+
+/* MODIA / ATELIER — experiencia editorial v3 */
+.mx-room{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,4vw,60px);padding:62px clamp(14px,5vw,70px) 28px;isolation:isolate;background:linear-gradient(0deg,#b99e9b66 0 17%,transparent 17%),radial-gradient(ellipse at 50% 0,#fff8e5 0,transparent 56%),repeating-linear-gradient(90deg,#e6d4de 0 1px,#f8efed 1px 120px);}
+.mx-room::before{content:'';position:absolute;inset:0;pointer-events:none;background:conic-gradient(from 155deg at 25% 0%,transparent 0deg,#fff8db88 18deg,transparent 40deg),conic-gradient(from 160deg at 75% 0%,transparent 0deg,#fff8db88 20deg,transparent 40deg);animation:atelier-roomlight 6s ease-in-out infinite alternate;z-index:-1}
+@keyframes atelier-roomlight{from{opacity:.45}to{opacity:1}}
+.mx-room-spot{position:relative;isolation:isolate;overflow:hidden;min-height:0;transition:transform .35s,box-shadow .35s!important;outline-offset:4px;}
+.mx-room-spot::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--atelier-x,50%) var(--atelier-y,50%),#fff9 0%,transparent 55%);opacity:0;transition:opacity .3s;z-index:-1}.mx-room-spot:hover::after{opacity:1}.mx-room-spot:hover{transform:translateY(-5px)!important;box-shadow:0 14px 30px #6c456a30}
+.mx-rack .mx-room-art{max-width:360px}.mx-dressing .mx-room-art{max-width:230px}.mx-room-spot small{letter-spacing:.04em}.mx-room-spot b{color:#493250}
+#probador .studio-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px);align-items:stretch}
+#probador .studio-grid .studio-result{grid-column:1/-1;background:linear-gradient(130deg,#fcf9ff 0%,#f3eaf9 57%,#eadcf4 100%);border:1px solid #d8c4e6;overflow:hidden;}
+#probador .studio-grid .studio-person,#probador .studio-grid .garment-workspace{background:linear-gradient(165deg,#fff 70%,#faf6ff);box-shadow:0 14px 40px #73588b10;}
+#probador .studio-grid .garment-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;}
+#probador .studio-grid .garment-tabs button{padding:9px 4px;line-height:1.3;min-height:38px;}
+.atelier-collection{display:flex;flex-direction:column;gap:10px;min-width:0;}
+.atelier-collection-top{display:flex;justify-content:space-between;align-items:center;gap:10px;}
+.atelier-collection-top>div{display:grid;gap:2px;}.atelier-kicker{font:700 9px/1.4 Manrope,system-ui,sans-serif;letter-spacing:.19em;color:#916caa;}.atelier-collection-top strong{font:600 22px/1.15 'Cormorant Garamond',Georgia,serif;color:#392b45;}.atelier-count{white-space:nowrap;font-size:11px;color:#70558b;background:#f1e9f9;border-radius:99px;padding:6px 9px;}
+.atelier-search{display:flex;align-items:center;gap:8px;border:1px solid #e2d5eb;border-radius:8px;background:#fff;padding:7px 11px;color:#7c5898;}.atelier-search input{width:100%;min-width:0;border:0;outline:none;background:transparent;font-size:12px;color:#392b45;}.atelier-search:focus-within{outline:2px solid #a17ec4;outline-offset:2px;}
+.atelier-filters{display:flex;gap:5px;overflow-x:auto;padding:1px 1px 5px;scrollbar-width:thin;scrollbar-color:#c8b2da transparent;}.atelier-filters button{white-space:nowrap;flex-shrink:0;border:1px solid #e0d3ea;border-radius:20px;padding:6px 10px;font-size:10px;font-weight:700;color:#6c5182;background:#fff;cursor:pointer;}.atelier-filters button[aria-pressed=true]{color:#fff;background:#76509d;border-color:#76509d;}
+.atelier-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:start;gap:10px;padding:4px 8px 7px 4px;height:340px;overflow:auto;scrollbar-width:thin;scrollbar-color:#ba9bd0 #f4eef8;border-radius:8px;overscroll-behavior:contain;}
+.atelier-tile{display:grid;gap:3px;padding:4px;border:1px solid #e4d8ee;border-radius:10px;background:#fff;min-width:0;transition:border-color .2s,box-shadow .2s;}.atelier-tile:hover{border-color:#b68dcf;box-shadow:0 6px 14px #72518f15;}.atelier-tile.is-selected{border-color:#8e60bb;box-shadow:0 0 0 1px #8e60bb;background:#f7f0ff;}.atelier-pick{min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;padding:0;color:#38283f;cursor:pointer;}.atelier-art{position:relative;display:block;width:100%;height:112px;overflow:hidden;border-radius:7px;background:radial-gradient(ellipse at 50% 30%,#fff,#f0e7f7);}.atelier-art::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,#fff8 49%,transparent 68%);transform:translateX(-110%);}.atelier-tile:hover .atelier-art::after{animation:atelier-glint .7s ease;}.atelier-art img{height:100%;width:100%;object-fit:contain;padding:5px;transform-origin:50% 7%;}.atelier-tile:hover img{animation:mx-sway .7s ease;}.atelier-pick strong{font-size:11px;line-height:1.2;text-align:center;min-height:27px;display:grid;place-items:center;overflow-wrap:anywhere;}.atelier-pick small{font-size:10px;color:#775490;font-weight:700;}.atelier-check{position:absolute;right:5px;top:5px;border-radius:50%;width:22px;height:22px;background:#76509d;color:white;display:grid;place-items:center;opacity:0;transform:scale(.6);transition:opacity .2s,transform .2s;}.is-selected .atelier-check{opacity:1;transform:scale(1);}.atelier-tag{border:0;border-top:1px solid #ede4f3;background:transparent;color:#76509d;cursor:pointer;font:600 10px Manrope,system-ui,sans-serif;padding:4px 1px;}.atelier-tag:hover{text-decoration:underline;}.atelier-pick:focus-visible,.atelier-tag:focus-visible,.atelier-filters button:focus-visible{outline:2px solid #8e60bb;outline-offset:2px;}
+.atelier-scroll-hint{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:#887197;padding-inline:4px;}.atelier-scroll-hint span{animation:atelier-bob 1.8s ease-in-out infinite;}.atelier-empty{grid-column:1/-1;font-size:12px;color:#826c92;}.atelier-selected{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px;border:1px dashed #d9c6e9;background:#f9f5fd;border-radius:9px;padding:10px 12px;}.atelier-selected.is-selected{border-style:solid;border-color:#b597ce;background:#eee4f8;}.atelier-selected-copy{min-width:0;display:grid;gap:3px;}.atelier-selected strong{font-size:13px;color:#493250;overflow-wrap:anywhere;}.atelier-selected small{font-size:11px;color:#775b8e;}.atelier-selected button{border:1px solid #c9aedc;border-radius:20px;background:#fff;padding:7px 10px;font-size:11px;color:#69478b;cursor:pointer;}.atelier-pop{animation:atelier-pop .35s ease;}
+@keyframes atelier-glint{to{transform:translateX(110%)}}@keyframes atelier-bob{50%{translate:0 3px}}@keyframes atelier-pop{50%{scale:1.035}}
+#probador .studio-grid .garment-stage-shell{flex:0 0 auto;min-height:var(--studio-height);}
+#probador .studio-grid .studio-person>.stage-container,#probador .studio-grid .studio-person>#photoPreviewWrap{flex:1 1 auto;min-height:var(--studio-height);}
+.atelier-result-layout{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(20px,4vw,56px);align-items:center;}.atelier-result-visual,.atelier-result-controls{min-width:0;}.atelier-result-controls{display:flex;flex-direction:column;gap:10px;}.atelier-result-intro{padding:4px 0 10px;}.atelier-result-intro h4{font:600 clamp(32px,4vw,54px)/1 'Cormorant Garamond',Georgia,serif;color:#3c294d;margin:9px 0;}.atelier-result-intro em{color:#8f62b7;font-weight:500;}.atelier-result-intro p{font-size:13px;color:#7c668e;line-height:1.6;margin:8px 0;}.atelier-result-controls .status-bar{margin:0;}.atelier-result-controls .mx-result-actions{margin:0;}.atelier-result-controls .light-selector-bar{margin:0;}.atelier-result-controls .zoom-toolbar{margin:0;}.atelier-result-controls .btn-primary-modern{position:relative;isolation:isolate;overflow:hidden;}.atelier-result-controls .btn-primary-modern:not(:disabled)::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 20%,#fff4 50%,transparent 80%);transform:translateX(-100%);animation:atelier-shine 4s ease-in-out infinite;z-index:-1;}@keyframes atelier-shine{0%,70%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+#probador .studio-grid .studio-result #viewerStage{height:clamp(330px,42vw,530px);min-height:0;position:relative;isolation:isolate;border:1px solid #d8c4e6;background:radial-gradient(ellipse at 50% 5%,#fff 0,#eee2f6 45%,#dac6e9 100%);overflow:hidden;}
+#probador .studio-grid .studio-result #viewerStage .photo-pan-wrap img{max-height:100%;}
+.atelier-scan{display:none;position:absolute;inset:0;z-index:8;pointer-events:none;overflow:hidden;background:repeating-linear-gradient(0deg,#d9c1ef15 0 1px,transparent 1px 8px);}.atelier-generating .atelier-scan{display:block;}.atelier-scan i{position:absolute;left:0;right:0;top:0;height:3px;background:#fef7ff;box-shadow:0 0 20px 7px #aa6fe6;animation:atelier-scan 2.5s ease-in-out infinite alternate;}.atelier-scan span{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:20px;background:#4f336c;color:white;padding:8px 12px;font-size:9px;letter-spacing:.15em;}.atelier-generating .spark-emblem{animation:atelier-breathe 1.5s ease-in-out infinite alternate;}.atelier-revealed #photoPanWrap{animation:atelier-reveal .8s ease both;}@keyframes atelier-scan{to{top:calc(100% - 3px)}}@keyframes atelier-breathe{to{scale:1.12;box-shadow:0 0 24px #bb8ae9}}@keyframes atelier-reveal{from{opacity:0;filter:blur(9px)}to{opacity:1;filter:blur(0)}}
+@media(max-width:950px){.atelier-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.atelier-result-layout{gap:18px;}.atelier-result-intro h4{font-size:36px;}}
+@media(max-width:700px){#probador .studio-grid{grid-template-columns:minmax(0,1fr);}.atelier-result-layout{grid-template-columns:minmax(0,1fr);}.atelier-grid{grid-template-columns:repeat(3,minmax(0,1fr));height:340px;}.atelier-art{height:96px;}.mx-room{gap:8px;padding:48px 10px 15px;}.mx-room-spot b{font-size:18px;}.mx-room-spot small{font-size:10px;}.mx-room-art{height:120px;}#probador .studio-grid .studio-result #viewerStage{height:360px;}.atelier-result-intro h4{font-size:37px;}}
+@media(max-width:380px){.atelier-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.atelier-result-intro h4{font-size:32px;}.atelier-collection-top strong{font-size:18px;}}
+@media(prefers-reduced-motion:reduce){.mx-room::before,.atelier-scroll-hint span,.atelier-pop,.atelier-tile:hover img,.atelier-tile:hover .atelier-art::after,.atelier-generating .atelier-scan i,.atelier-generating .spark-emblem,.atelier-revealed #photoPanWrap,.atelier-result-controls .btn-primary-modern::after{animation:none!important}.atelier-tile,.mx-room-spot{transition:none!important;}}
+/* Evitar superposición de la asesora y el recorrido guiado. */
+body.atelier-tour-active .vst-mascot-sidecard{visibility:hidden!important;pointer-events:none!important;}
+
+/* === Ajustes solicitados: edición más editorial y menos común === */
+/* Presentación boutique más sofisticada */
+.mx-room{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(243,224,193,.42), transparent 34%),
+    linear-gradient(180deg, rgba(255,255,255,.42), rgba(245,238,244,.18));
+  border:1px solid rgba(188,161,130,.28);
+  box-shadow: 0 18px 55px rgba(71,44,95,.08), inset 0 1px 0 rgba(255,255,255,.55);
+}
+.mx-room::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(110deg, transparent 0%, rgba(255,255,255,.18) 32%, transparent 48%);
+  mix-blend-mode:screen;opacity:.9;animation:mxSheen 10s linear infinite;
+}
+@keyframes mxSheen{from{transform:translateX(-48%)}to{transform:translateX(120%)}}
+.mx-room-spot{
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(180deg, rgba(255,255,255,.56), rgba(255,247,251,.2));
+  border:1px solid rgba(178,149,117,.14);
+  box-shadow:0 10px 24px rgba(90,60,116,.08), inset 0 1px 0 rgba(255,255,255,.75);
+}
+.mx-room-spot::after{
+  content:'';position:absolute;inset:auto -20% -45% -20%;height:70%;
+  background:radial-gradient(ellipse at center, rgba(210,181,138,.16), transparent 62%);
+  pointer-events:none;
+}
+.mx-room-label{letter-spacing:.42em;color:#9d7f88;text-shadow:0 1px 0 rgba(255,255,255,.75)}
+.mx-room-spot b{letter-spacing:-.02em}
+
+/* Más limpia la mascota: sin recuadro detrás del personaje */
+.vst-result-mascot,
+.vst-mascot-art,
+.vst-mascot-art svg,
+.mx-mascot-tools{
+  background:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+}
+.vst-mascot-sidecard .vst-mascot-message{
+  background:rgba(255,250,255,.96) !important;
+  border:1px solid rgba(214,196,236,.84) !important;
+  box-shadow:0 10px 24px rgba(62,37,86,.12) !important;
+}
+.vst-mascot-sidecard .vst-result-mascot{height:auto!important;min-height:0!important;padding:0!important}
+.vst-mascot-sidecard .vst-mascot-art{filter:drop-shadow(0 12px 18px rgba(79,48,100,.18));}
+.mx-mascot-tools{gap:6px;margin-top:4px}
+.mx-mascot-tools button{
+  border:1px solid rgba(190,172,215,.72);
+  background:rgba(255,250,255,.92);
+  box-shadow:0 4px 14px rgba(58,39,80,.08);
+}
+
+/* La cinta va más lenta y más elegante */
+.modia-marquee__track{animation-duration:34s !important;}
+@media(max-width:700px){.modia-marquee__track{animation-duration:30s !important;}}
+
+/* Ajuste de bloque de resultado sin opción de luz */
+.atelier-result-intro{
+  position:relative;
+  padding:18px 18px 16px;
+  border-radius:22px;
+  background:linear-gradient(180deg, rgba(255,255,255,.74), rgba(249,244,252,.5));
+  border:1px solid rgba(205,190,224,.5);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.82);
+}
+.atelier-result-intro::before{
+  content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(circle at 8% 22%, rgba(255,255,255,.55), transparent 26%), radial-gradient(circle at 88% 15%, rgba(227,208,248,.52), transparent 30%);
+}
+
+/* Apariencia menos común para la zona del probador */
+.studio-result .media-stage{
+  box-shadow:0 22px 45px rgba(70,43,96,.11), inset 0 0 0 1px rgba(255,255,255,.36);
+}
+.fx-polaroid{
+  transform:rotate(-2.2deg);
+  box-shadow:0 18px 34px rgba(66,43,88,.16);
+}
+
+/* Audio controls: lightweight visual playback indication and voice audition. */
+.mx-voice-label{display:grid;gap:8px;margin:14px 0;font-size:13px;font-weight:600}.mx-voice-select{width:100%;max-width:100%;font:inherit;color:#49315f;background:#fff;border:1px solid #d8c6eb;padding:10px;border-radius:10px}.mx-voice-note{color:#776285;font-size:12px}.mx-playing{position:relative;border-color:#9d79bf!important}.mx-playing::after{content:'';display:inline-block;width:10px;height:12px;margin-left:8px;vertical-align:middle;background:linear-gradient(90deg,#9065b5 0 24%,transparent 24% 37%,#b58ed5 37% 63%,transparent 63% 76%,#9065b5 76%);animation:mxBeat .54s ease-in-out infinite alternate;transform-origin:center bottom}@keyframes mxBeat{from{transform:scaleY(.4)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.mx-playing::after{animation:none}}
+/* Floating assistant controls must accept clicks even though its container is transparent. */
+.vst-mascot-sidecard .mx-mascot-tools button{pointer-events:auto!important;touch-action:manipulation}.toast-container,.toast-container .toast-banner{pointer-events:none!important}
+
+
+/* ===== Paso 2 renovado: colección horizontal tipo perchero ===== */
+.garment-workspace .atelier-collection{gap:14px;}
+.garment-workspace .atelier-collection-top{align-items:end;gap:14px;flex-wrap:wrap;}
+.garment-workspace .atelier-collection-top>div{gap:4px;}
+.garment-workspace .atelier-search{max-width:440px;}
+.garment-workspace .atelier-filters{display:flex;flex-wrap:wrap;gap:10px;}
+.garment-workspace .atelier-filters button{border-radius:999px;padding:9px 16px;font:600 12px/1 Manrope,system-ui,sans-serif;}
+.garment-workspace .atelier-grid{position:relative;display:flex;gap:24px;padding:42px 10px 22px;height:auto;min-height:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;scroll-snap-type:x proximity;overscroll-behavior-x:contain;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,0) 28%);}
+.garment-workspace .atelier-grid::before{content:'';position:absolute;left:0;right:0;top:20px;height:3px;border-radius:99px;background:rgba(214,188,238,.75);}
+.garment-workspace .atelier-empty{min-width:100%;padding:16px 0;}
+.garment-workspace .atelier-tile{position:relative;flex:0 0 170px;display:grid;gap:8px;padding:0;background:transparent;border:0!important;border-radius:0!important;scroll-snap-align:start;}
+.garment-workspace .atelier-rack-card::before{content:'';position:absolute;left:50%;top:-10px;transform:translateX(-50%);width:86px;height:52px;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 72'%3E%3Cg fill='none' stroke='%23cba96b' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M58 7c0-3 2-5 5-5s6 3 6 6c0 4-3 7-6 10-3 2-4 4-3 7' stroke-width='3.2'/%3E%3Cpath d='M12 44 56 21c2-1 5-1 7 0l45 23' stroke-width='3.4'/%3E%3Cpath d='M24 43c11 17 61 17 72 0' stroke-width='3.2'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none;filter:drop-shadow(0 3px 6px rgba(0,0,0,.28));}
+.garment-workspace .atelier-zoom{position:absolute;top:0;left:6px;z-index:4;border:1px solid rgba(163,130,198,.35);background:rgba(53,37,74,.66);backdrop-filter:blur(6px);color:#efe5fb;border-radius:6px;padding:7px 11px;font:600 11px/1 Manrope,system-ui,sans-serif;opacity:.95;}
+.garment-workspace .atelier-pick{gap:10px;align-items:stretch;text-align:left;padding-top:10px;}
+.garment-workspace .atelier-art{display:flex;align-items:flex-start;justify-content:center;width:100%;height:200px;padding:8px 10px 0;overflow:visible;background:transparent!important;border-radius:0!important;}
+.garment-workspace .atelier-art img{width:100%;height:100%;object-fit:contain;padding:0;filter:drop-shadow(0 12px 20px rgba(0,0,0,.22));transform-origin:50% 0%;transition:transform .35s ease,filter .35s ease;}
+.garment-workspace .atelier-tile:hover .atelier-art img,.garment-workspace .atelier-tile:focus-within .atelier-art img{transform:translateY(-4px) scale(1.03);filter:drop-shadow(0 20px 30px rgba(0,0,0,.3));animation:mx-sway .9s ease-in-out 1;}
+.garment-workspace .atelier-pick strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:16px;line-height:1.1;min-height:38px;text-align:center;}
+.garment-workspace .atelier-pick small{font:700 13px/1.2 Manrope,system-ui,sans-serif;color:#ccb7df;text-align:center;}
+.garment-workspace .atelier-tag{justify-self:center;border:1px solid rgba(164,130,198,.35);border-radius:6px;padding:7px 12px;background:rgba(44,28,62,.55)!important;color:#efe3ff!important;font:600 11px/1 Manrope,system-ui,sans-serif;}
+.garment-workspace .atelier-tag:hover,.garment-workspace .atelier-zoom:hover{text-decoration:none;background:rgba(75,51,104,.85)!important;border-color:rgba(220,196,242,.55);}
+.garment-workspace .atelier-tile.is-selected .atelier-tag,.garment-workspace .atelier-tile.is-selected .atelier-zoom{border-color:#d6b5ff;background:rgba(91,56,132,.92)!important;color:#fff!important;}
+.garment-workspace .atelier-check{right:12px;top:18px;width:26px;height:26px;background:#e2cdf7;color:#241430;font-weight:800;box-shadow:0 8px 18px rgba(0,0,0,.2);}
+.garment-workspace .atelier-scroll-hint{padding-inline:6px;font-size:11px;letter-spacing:.05em;}
+.garment-workspace .atelier-selected{margin-top:8px;}
+
+/* Oculta la antigua colección duplicada para concentrar la experiencia en el paso 2 */
+.collection-section{display:none!important;}
+
+@media (max-width: 900px){
+  .garment-workspace .atelier-grid{gap:18px;padding-inline:6px;}
+  .garment-workspace .atelier-tile{flex-basis:155px;}
+  .garment-workspace .atelier-art{height:176px;}
+}
+@media (max-width: 700px){
+  .garment-workspace .atelier-grid{gap:16px;padding-top:38px;padding-bottom:16px;}
+  .garment-workspace .atelier-grid::before{top:18px;}
+  .garment-workspace .atelier-tile{flex-basis:145px;}
+  .garment-workspace .atelier-rack-card::before{width:74px;height:46px;top:-8px;}
+  .garment-workspace .atelier-art{height:160px;}
+  .garment-workspace .atelier-pick strong{font-size:14px;min-height:34px;}
+}

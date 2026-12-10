@@ -1,0 +1,67 @@
+MODIA — EDITORIAL AUTOMÁTICO / NUEVA EDICIÓN
+
+1. Extrae el ZIP completo en una carpeta nueva.
+2. Cierra el servidor anterior y copia tu .env privado a la nueva carpeta.
+3. Ejecuta INICIAR_MODIA.bat y abre Chrome.
+4. Enciende la lámpara y entra a la boutique: la música y el saludo se inician automáticamente en ese momento. Chrome puede impedir el audio antes de una interacción. El icono musical de la cabecera permite silenciar o reactivar el sonido.
+
+CAMBIOS: sin barra de reproducción de la galería ni panel de controles de música, volumen y efectos. Las fotografías cambian automáticamente cada 6,5 segundos mientras la galería esté visible; el movimiento entra desde la derecha, rebota suavemente hacia la izquierda y se estabiliza. Los textos de moda se actualizan con las fotos. Se respeta el movimiento reducido del dispositivo. El visor de fotos sigue disponible. La voz usa la síntesis de español del navegador y prioriza voces femeninas instaladas; su disponibilidad y timbre dependen del sistema. La sección de prendas del paso 2 conserva su perchero horizontal.
+
+VERIFICACIÓN: prueba local del DOM con recursos embebidos, cambio automático, visor, evento de bienvenida de voz simulado, activación de audio y silencio, carga y selección de prendas, diseño móvil. No se escuchó físicamente el audio ni se verificaron FASHN, cámara ni las fotos remotas. Se usan prendas locales de respaldo cuando no hay conexión.
+
+--- DOCUMENTACIÓN DE VERSIONES ANTERIORES (solo referencia) ---
+
+MODIA — EDICIÓN EDITORIAL CIRUELA
+
+Descomprime todo el ZIP. Abre INICIAR_MODIA.bat para usar el probador con FASHN. Conserva el archivo .env anterior (no está incluido).
+Tema oscuro unificado, galería circular, controles lilas y asesora desplegable. Las fotografías externas necesitan internet; la galería tiene recursos locales de respaldo.
+
+MODIA — EDITORIAL CON TRANSICIONES CIRCULARES
+
+Extrae el ZIP completo, cierra el servidor anterior, copia tu .env privado y ejecuta INICIAR_MODIA.bat con Node.js 22.
+
+NUEVO INICIO
+- Dos fotografías de moda en portales de arco, sobre fondo ciruela.
+- Revelación circular escalonada al entrar o llegar a la galería con scroll.
+- Cambio automático por parejas, con barrido circular, pausa, flechas, teclado y gesto horizontal.
+- Acercamiento al pasar el cursor, parallax discreto y visor de fotografía completa al pulsar +. Escape cierra el visor.
+- Respeta la opción Efectos y el movimiento reducido del sistema. La asesora se oculta mientras se ve la galería y reaparece fuera de ella.
+- Se conservaron las 12 referencias de imágenes originales (una repetida) de Unsplash. Requieren conexión a internet. Si alguna no carga, se muestra una prenda local marcada como alternativa.
+
+PRUEBAS: comprobación de sintaxis, rutas HTTP y prueba del DOM en Chromium con recursos locales interceptados: apertura, cambio de pareja, pausa, visor, cierre con Escape y tamaño móvil. El entorno bloquea la navegación local directa y las imágenes externas. No se probó la API real, cámara ni audio físico.
+
+MODIA — EDICIÓN ATELIER INTERACTIVO
+
+1. Extrae el ZIP completo en una carpeta nueva y conserva tu versión anterior.
+2. Cierra el servidor de la versión anterior (Ctrl+C en la consola).
+3. Abre INICIAR_MODIA.bat (requiere Node.js 22).
+4. En Chrome visita http://localhost:3000, enciende la lámpara y entra.
+
+NOVEDADES
+- Boutique con dos espacios: perchero y vestidor. Se retiró el espejo.
+- Tu prenda: colección de 20 prendas originales, con búsqueda, filtros, desplazamiento, selección y etiquetas. También conserva Subir foto y Cámara.
+- Resultado con IA debajo de Tu fotografía y Tu prenda, con visor amplio y controles de luz, zoom, consentimiento, generación, descarga y comparación.
+- Efectos: iluminación animada de boutique, reflejo al pasar el cursor, balanceo y realce de prendas, escaneo mientras se genera un look y revelado del resultado. Las animaciones respetan la preferencia de movimiento reducido.
+- Se conservan la asesora de estilo, voz opcional, música ambiental con volumen, catálogo principal y recorrido guiado. La asesora se oculta durante el recorrido para evitar superposición.
+
+IA: si ya tienes un archivo .env privado, cópialo de tu carpeta anterior a la nueva. Nunca compartas ni subas .env a GitHub. Si no tienes clave, puedes explorar la interfaz sin generar resultados. Sigue LEEME_IA.txt para configurar FASHN. No se ha publicado esta edición en GitHub ni Render.
+
+VERIFICACIÓN: se comprobó la sintaxis de JavaScript y servidor, las 27 rutas HTTP, la presencia de los 20 PNG, la estructura HTML y la interfaz en una copia de prueba sin conexión a internet: colección, búsqueda, selección, quitar selección, pestañas, etiquetas, recomendaciones y orden de columnas en escritorio y móvil. El navegador del entorno bloqueó localhost; no se verificó la cámara física ni la generación real con FASHN, voz o música en esta edición. Las fotografías remotas y fuentes originales requieren internet.
+
+
+MODIA ATELIER — 20 EFECTOS ADICIONALES
+Conserva las 20 prendas y la disposición: Tu fotografía + Tu prenda arriba; Resultado IA abajo.
+Efectos: seda, tipografía cinética, botones magnéticos, profundidad 3D, extracción y transferencia de prendas, flash, Polaroid, progreso animado, expresiones, movimiento de labios durante la voz, guía visual, vestuario por ocasión, burbujas, cuatro sonidos, transiciones y aparición progresiva.
+Activa los sonidos desde la entrada o la boutique. Son sintetizados localmente; no necesitan API. La música ambiental conserva su control independiente. La voz usa el navegador y el movimiento de labios es simulado durante la locución.
+El botón Efectos permite reducir los efectos nuevos; se respeta la preferencia de movimiento reducido del sistema. Los efectos del cursor se limitan a dispositivos con ratón.
+El progreso muestra fases y tiempo transcurrido, no un porcentaje inventado. La animación de resultado solo se activa cuando se recibe una imagen.
+Verificado: sintaxis JS, rutas HTTP locales y prueba del DOM sin conexión con resultado simulado. Pendiente: cámara física, reproducción audible, voz del dispositivo y generación real FASHN. No se incluye ninguna clave privada.
+
+
+EDICIÓN AUDIO MODIA
+- Pulsa Activar música para iniciar la nueva melodía original de boutique (112 BPM), con volumen ajustable. La música baja durante la locución.
+- La asesora intenta hablar al entrar a la boutique. Pulsa Ajustar voz y Escuchar voz para probar una voz femenina en español disponible en tu equipo. Si no hay una adecuada, instala una voz en español en Windows (Configuración > Hora e idioma > Voz) y reinicia Chrome.
+- El navegador decide qué voces ofrece. El género no es un dato de su API, por lo que la elección automática por nombre no es una garantía.
+- El audio no requiere otra API.
+
+IDENTIDAD VISUAL: logo original integrado en bienvenida, cabecera, pie y favicon. Las versiones con fondo blanco y transparente están en assets/marca. Se mantienen las funciones de la edición anterior.

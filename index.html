@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ModIA — Encuentra tu estilo. Prueba sin límites. Probador virtual de moda con IA, patrón vectorial de fondo, efectos de luz, zoom y descarga PNG." />
+  <title>ModIA | Encuentra tu estilo. Prueba sin límites.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/experiencia.css">
+  <link rel="stylesheet" href="css/atelier-effects.css">
+  <link rel="stylesheet" href="css/circle-editorial.css">
+  <link rel="stylesheet" href="css/editorial-global.css">
+  <link rel="stylesheet" href="css/perspectives.css">
+  <link rel="stylesheet" href="css/automatic-editorial.css">
+  <link rel="stylesheet" href="css/maison-refined.css">
+  <link rel="stylesheet" href="css/maison-visual.css">
+  <link rel="stylesheet" href="css/marca.css">
+  <link rel="icon" type="image/png" href="assets/marca/logo-transparente.png">
+  <meta name="theme-color" content="#1c1425">
+</head>
+<body>
+  <!-- Variante cromática del logo para superficies oscuras, sin cambiar el PNG original. -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden;pointer-events:none">
+    <defs><filter id="modiaLogoLight" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+      <feColorMatrix type="matrix" values="-.25 .32 0 0 .94  -.42 .46 0 0 .88  -.08 .10 0 0 .99  0 0 0 1 0"/>
+    </filter></defs>
+  </svg>
+  <!-- Entrada interactiva de la boutique -->
+  <section id="boutiqueEntrance" class="boutique-entrance" role="dialog" aria-modal="true" aria-labelledby="boutiqueTitle" hidden>
+    <div class="boutique-interior" aria-hidden="true"></div>
+    <div class="boutique-door boutique-door-left" aria-hidden="true">
+      <div class="boutique-window"></div><div class="boutique-handle"></div>
+    </div>
+    <div class="boutique-door boutique-door-right" aria-hidden="true">
+      <div class="boutique-window"></div><div class="boutique-handle"></div>
+    </div>
+    <div class="boutique-welcome">
+      <div class="boutique-kicker">MAISON DE STYLE  /  EXPERIENCIA DIGITAL</div>
+      <h1 id="boutiqueTitle" class="marca-bienvenida"><img src="assets/marca/logo-transparente.png" alt="MOD IA — Moda inteligente" width="1168" height="1049"></h1>
+      <p class="boutique-tagline">El arte de vestir tu esencia.</p>
+      <p class="boutique-description">Explora nuevas siluetas, descubre combinaciones y encuentra una forma de vestir tan singular como tú.</p>
+      <button type="button" id="boutiqueLamp" class="boutique-lamp" aria-pressed="false" aria-label="Encender las luces"><svg class="retro-lamp" viewBox="0 0 280 245" width="280" height="245" fill="none" aria-hidden="true"><defs>
+<linearGradient id="metalReal" x1="0" x2="1"><stop stop-color="#644625"/><stop offset=".22" stop-color="#c39c5d"/><stop offset=".43" stop-color="#fff1bf"/><stop offset=".65" stop-color="#a77c3e"/><stop offset=".85" stop-color="#e7c88d"/><stop offset="1" stop-color="#654a2b"/></linearGradient>
+<linearGradient id="fabricReal" x1="0" y1="0" x2="1" y2=".35"><stop stop-color="#F1E6FF"/><stop offset=".19" stop-color="#D9C3FA"/><stop offset=".42" stop-color="#B28CEB"/><stop offset=".56" stop-color="#8760BD"/><stop offset=".81" stop-color="#674393"/><stop offset="1" stop-color="#9A6AE7"/></linearGradient>
+<radialGradient id="insideReal"><stop stop-color="#e6cba5"/><stop offset="1" stop-color="#584562"/></radialGradient>
+<radialGradient id="glassReal" cx=".3" cy=".24" r=".8"><stop stop-color="#f9f4e9" stop-opacity=".9"/><stop offset=".24" stop-color="#b7a7aa"/><stop offset=".8" stop-color="#655967"/><stop offset="1" stop-color="#e0d6d7"/></radialGradient>
+<radialGradient id="litReal"><stop stop-color="#fffef4"/><stop offset=".55" stop-color="#fff3c8"/><stop offset="1" stop-color="#ffcf76"/></radialGradient>
+<radialGradient id="auraReal"><stop stop-color="#ffdda0" stop-opacity=".75"/><stop offset="1" stop-color="#ffe1aa" stop-opacity="0"/></radialGradient>
+<pattern id="weaveReal" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0H3M0 0V3" stroke="#fff" stroke-opacity=".14" stroke-width=".45"/><path d="M1.5 0V3" stroke="#493353" stroke-opacity=".12" stroke-width=".4"/></pattern>
+<clipPath id="shadeClip"><path d="M91 43Q135 31 179 43L225 123Q135 151 45 123Z"/></clipPath>
+</defs><ellipse class="retro-aura" cx="135" cy="143" rx="135" ry="98" fill="url(#auraReal)"/>
+<path d="M135 0V30" stroke="#29232b" stroke-width="6"/><path d="M134 0V30" stroke="#857b86" stroke-width="1"/><rect x="123" y="26" width="24" height="18" rx="5" fill="url(#metalReal)"/>
+<ellipse cx="135" cy="122" rx="90" ry="17" fill="url(#insideReal)" stroke="url(#metalReal)" stroke-width="2"/>
+<rect x="122" y="105" width="26" height="18" rx="3" fill="url(#metalReal)"/>
+<path class="real-bulb-glass" d="M135 119C121 119 111 129 111 143C111 154 117 159 124 166L126 174H144L146 166C153 159 159 153 159 143C159 129 149 119 135 119Z" fill="url(#glassReal)" stroke="#c4b6ae" stroke-width="1.1"/>
+<path d="M129 165V146L135 140L141 146V165" stroke="#a88459" stroke-width="1.3" opacity=".75"/><path d="M119 136Q122 128 130 126" stroke="#fff" stroke-width="2.7" stroke-linecap="round" opacity=".55"/>
+<path d="M91 43Q135 31 179 43L225 123Q135 141 45 123Z" fill="url(#fabricReal)"/>
+<path d="M91 43Q135 31 179 43L225 123Q135 141 45 123Z" fill="url(#weaveReal)"/>
+<g clip-path="url(#shadeClip)" stroke="#59406f" stroke-opacity=".25" stroke-width="1.4"><path d="M91 40Q75 85 45.0 129"/><path d="M102 40Q90 85 67.5 129"/><path d="M113 40Q105 85 90.0 129"/><path d="M124 40Q120 85 112.5 129"/><path d="M135 40Q135 85 135.0 129"/><path d="M146 40Q150 85 157.5 129"/><path d="M157 40Q165 85 180.0 129"/><path d="M168 40Q180 85 202.5 129"/><path d="M179 40Q195 85 225.0 129"/></g><path d="M91 43Q135 31 179 43M45 123Q135 143 225 123" stroke="url(#metalReal)" stroke-width="3" stroke-linecap="round"/>
+<g class="pull-chain"><path d="M187 131V198" stroke="#6c4c2d" stroke-width="3" stroke-linecap="round"/><circle cx="187" cy="134" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="139" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="144" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="149" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="154" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="159" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="164" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="169" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="174" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="179" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="184" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="189" r="2.6" fill="url(#metalReal)"/><circle cx="187" cy="194" r="2.6" fill="url(#metalReal)"/><path d="M187 197C179 197 177 209 181 217Q187 224 193 217C197 209 195 197 187 197Z" fill="url(#metalReal)" stroke="#785833" stroke-width=".8"/></g></svg><span id="lampLabel">Tira del cordón para iluminar</span><small class="pull-hint">Desliza el cordón hacia abajo o pulsa la lámpara</small></button>
+      <button type="button" id="boutiqueEnter" hidden class="boutique-enter">Descubrir la boutique <span aria-hidden="true">→</span></button>
+      
+      <div class="boutique-open"><i></i> <span id="shopStatus" aria-live="polite">Luces apagadas</span></div>
+    </div>
+    <div class="boutique-bottom" aria-hidden="true">TU ESENCIA · TU ESTILO · TU MOMENTO</div>
+  </section>
+
+  <!-- Fondo abstracto pastel inspirado en la referencia: formas suaves y líneas finas -->
+  <div class="fashion-vector-pattern abstract-background" id="fashionVectorPattern" aria-hidden="true">
+    <svg class="pattern-svg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+      <circle class="bg-orb orb-one" cx="110" cy="75" r="245" fill="#E8DDF8" fill-opacity=".66"/>
+      <circle class="bg-orb orb-two" cx="1345" cy="45" r="235" fill="#EBCFE5" fill-opacity=".54"/>
+      <circle class="bg-orb orb-three" cx="1390" cy="520" r="250" fill="#F4DFE9" fill-opacity=".68"/>
+      <path class="bg-wave" d="M250 900C340 670 470 650 600 735C725 820 810 790 900 675C1010 535 1170 515 1440 590V900H250Z" fill="#E8DDF8" fill-opacity=".42"/>
+      <g class="bg-lines" stroke="#AFA0C5" stroke-opacity=".43" stroke-width="1.25">
+        <path d="M-90 160C40 275 160 245 265 135C355 40 365-35 335-120"/>
+        <path d="M-70 205C55 310 190 275 290 160C375 62 390-25 360-110"/>
+        <path d="M950-90C900 65 1000 170 1130 205C1270 245 1390 205 1510 130"/>
+        <path d="M1015-110C955 35 1045 150 1175 185C1320 225 1420 190 1530 115"/>
+        <path d="M120 890C250 720 365 680 510 730C655 780 760 805 850 690C965 545 1105 500 1470 535"/>
+        <path d="M-80 540C105 430 235 445 365 520C500 598 620 610 735 500C850 390 930 370 1090 405C1240 438 1355 390 1510 315"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Barra superior -->
+  <header class="topbar">
+    <a class="brand brand-modia" href="#inicio" aria-label="ModIA inicio">
+      <img class="brand-logo" src="assets/marca/logo-transparente.png" alt="MOD IA — Moda inteligente" width="1168" height="1049">
+    </a>
+
+    <nav id="nav">
+      <a href="#inicio" class="active">Inicio</a>
+      <a href="#boutiqueVirtual">Boutique</a>
+       <a href="#probador">Probador virtual</a>
+      <a href="#probador">Colección</a>
+      <a href="#como-funciona">Cómo funciona</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button type="button" id="mxMusic" class="maison-audio" aria-label="Silenciar audio" title="Silenciar audio" aria-pressed="false">♫</button>
+      <a class="btn-try-now" href="#probador">
+        <span>Probar ahora</span>
+        <span>↗</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <!-- Cinta infinita de identidad ModIA -->
+  <div class="modia-marquee" role="region" aria-label="ModIA, tu vestidor virtual con inteligencia artificial">
+    <div class="modia-marquee__track" aria-hidden="true">
+      <div class="modia-marquee__group">
+        <span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i>
+      </div>
+      <div class="modia-marquee__group">
+        <span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i><span>✦ ModIA</span><i></i><span>— TU VESTIDOR VIRTUAL CON IA</span><i></i><i></i>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- INICIO EDITORIAL INSPIRADO EN LA IMAGEN ADJUNTA -->
+    <div class="hero-band circle-hero-band">
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <div class="hero-kicker">01 / EL EDITORIAL</div>
+
+          <h1>
+            Encuentra tu estilo.
+            <span class="accent-line">Prueba sin límites.</span>
+          </h1>
+
+          <p>Descubre cómo te queda la ropa antes de elegirla. Sube una fotografía de cuerpo completo, de cabeza a pies, o usa tu cámara y explora nuevos looks al instante.</p>
+
+          <div class="hero-cta-row">
+            <a class="btn-hero-primary" href="#probador">
+              <span>Comenzar a probar</span>
+              <span>→</span>
+            </a>
+            <a class="btn-hero-link" href="#como-funciona">Conoce cómo funciona</a>
+          </div>
+
+          <div class="hero-steps-strip">
+            <div class="hero-step-item">
+              <b>01</b>
+              <span>Cámara o foto</span>
+            </div>
+            <div class="hero-step-item">
+              <b>02</b>
+              <span>Elige tu look</span>
+            </div>
+            <div class="hero-step-item">
+              <b>03</b>
+              <span>Visualiza el resultado</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Editorial inmersivo: dos portales de moda con revelación circular. -->
+        <section class="circle-editorial" id="circleEditorial" aria-label="Inspiración de moda" aria-roledescription="carrusel">
+          <div class="circle-editorial-head"><span>MAISON MODIA / INSPIRACIÓN</span><span>UNA NUEVA MIRADA A LA MODA</span></div>
+          <div class="circle-stage" id="circleStage">
+            <article class="circle-feature"><button type="button" class="circle-portal" data-portal="0" aria-label="Ampliar primer look">
+              <span class="circle-media"></span><span class="circle-shade"></span>
+              <span class="circle-copy"><small>01 / EL EDITORIAL</small><strong>Explora tu estilo.</strong><span class="circle-photo-name"></span></span><span class="circle-plus" aria-hidden="true">+</span>
+            </button><div class="circle-story"><span class="circle-story-kicker">MODIA / ESTILO 01</span><h3></h3><p></p><a href="#probador">Descubre tu look <span aria-hidden="true">↗</span></a></div></article>
+            <article class="circle-feature"><button type="button" class="circle-portal" data-portal="1" aria-label="Ampliar segundo look">
+              <span class="circle-media"></span><span class="circle-shade"></span>
+              <span class="circle-copy"><small>02 / INSPIRACIÓN</small><strong>Viste tu esencia.</strong><span class="circle-photo-name"></span></span><span class="circle-plus" aria-hidden="true">+</span>
+            </button><div class="circle-story"><span class="circle-story-kicker">MODIA / ESTILO 02</span><h3></h3><p></p><a href="#probador">Descubre tu look <span aria-hidden="true">↗</span></a></div></article>
+          </div>
+          <span id="circleStatus" class="circle-sr" aria-live="polite"></span>
+        </section>
+      </section>
+    </div>
+
+<section class="section mx-section" id="boutiqueVirtual">
+  <div class="mx-heading"><span class="eyebrow-tag">EXPERIENCIA / MAISON MODIA</span><h2>Entra en tu <em>boutique</em></h2><p>Descubre la colección y entra a tu vestidor personal.</p></div>
+  <div class="maison-edit" aria-label="Explora ModIA">
+    <div class="maison-edit-top"><span>MODIA · MAISON</span><span>LA MODA ES UNA FORMA DE EXPRESARTE</span></div>
+    <article class="maison-edit-story maison-collection-story">
+      <div class="maison-edit-copy">
+        <span class="maison-edit-index">01 / LA COLECCIÓN</span>
+        <h3>El arte de <em>elegir.</em></h3>
+        <p>Descubre prendas que se adaptan a tu estilo. Explora la colección y encuentra nuevas formas de combinar.</p>
+        <a class="maison-edit-link" href="#elige-prenda">Explorar el perchero <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="maison-edit-clothes" aria-label="Blazer beige, vestido floral y cardigan lila">
+        <img src="assets/maison/blazer_beige.png" alt="Blazer beige" loading="lazy" width="1404" height="1452">
+        <img src="assets/maison/vestido_floral.png" alt="Vestido floral" loading="lazy" width="1335" height="1683">
+        <img src="assets/maison/cardigan_lila.png" alt="Cardigan lila" loading="lazy" width="1404" height="1326">
+      </div>
+    </article>
+    <article class="maison-edit-story maison-fitting-story">
+      <div class="maison-edit-clothes maison-edit-single">
+        <img src="assets/maison/01_vestido_champagne.png" alt="Vestido champagne" loading="lazy" width="993" height="1683">
+      </div>
+      <div class="maison-edit-copy">
+        <span class="maison-edit-index">02 / EL VESTIDOR</span>
+        <h3>Viste tu <em>esencia.</em></h3>
+        <p>Imagina cómo te queda una prenda antes de elegirla. Tu próximo look comienza con una fotografía.</p>
+        <a class="maison-edit-link" href="#probador">Entrar al probador <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+    <!-- PROBADOR VIRTUAL CON EFECTOS DE LUZ, ZOOM Y DESCARGA PNG -->
+    <section class="section" id="probador">
+      <div class="studio-header">
+        <div>
+          <span class="eyebrow-tag">02 / EL ATELIER</span>
+          <h2>Tu probador <span>virtual</span></h2>
+          <p>Tu estilo en tres pasos: añade tu foto, elige una prenda y visualiza tu nuevo look.</p>
+        </div>
+
+        <div class="stepper-pill">
+          <div class="step-chip active" id="wfStep1"><span>1</span> Tu foto</div>
+          <div class="step-sep" id="wfLine1"></div>
+          <div class="step-chip" id="wfStep2"><span>2</span> Prenda elegida</div>
+          <div class="step-sep" id="wfLine2"></div>
+          <div class="step-chip" id="wfStep3"><span>3</span> Look IA listo</div>
+          <button type="button" class="pattern-toggle-btn" id="patternToggleBtn" aria-pressed="true">
+            <span>✦ Patrón</span>
+            <strong id="patternToggleState">ON</strong>
+          </button>
+        </div>
+      </div>
+
+      <div class="studio-grid">
+        <!-- Columna 1: Entrada de Foto / Cámara / Modelo -->
+        <article class="bento-card studio-person">
+          <div class="card-head">
+            <div class="head-left">
+              <span class="step-badge">01</span>
+              <div>
+                <h3>Tu fotografía</h3>
+                <p>Cuerpo completo, de cabeza a pies</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="segmented-control">
+            <button type="button" class="seg-btn active" id="tabCamera">📷 Cámara</button>
+            <button type="button" class="seg-btn" id="tabUpload">↑ Subir foto</button>
+            <button type="button" class="seg-btn" id="tabModel">✨ Modelo</button>
+          </div>
+
+          <div id="cameraModeWrap" class="stage-container">
+            <div class="empty-dropzone" id="cameraStartBox">
+              <div class="icon-ring">📷</div>
+              <h4>Cámara en vivo</h4>
+              <p>Activa tu cámara para capturar tu foto o elige una modelo de estudio.</p>
+              <button type="button" class="btn-primary-modern" style="width:auto;margin-top:4px;padding:11px 20px;" id="startCameraBtn">Activar cámara</button>
+              <button type="button" class="link-subtle" id="switchToUploadLink">Subir foto desde archivo</button>
+            </div>
+
+            <div class="camera-stage hidden" id="cameraStage">
+              <video id="cameraVideo" autoplay playsinline muted></video>
+              <div class="body-sensor-overlay">
+                <svg viewBox="0 0 200 360" fill="none">
+                  <circle cx="100" cy="42" r="24" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5" />
+                  <path d="M55 110 C55 85, 145 85, 145 110 L158 215 L136 218 L128 145 L125 335 L103 335 L100 225 L97 335 L75 335 L72 145 L64 218 L42 215 Z" stroke="currentColor" stroke-width="2" stroke-dasharray="6 5" stroke-linejoin="round" />
+                </svg>
+                <span class="hud-pill">Encuadra tu cuerpo completo</span>
+              </div>
+              <div class="countdown-badge hidden" id="countdownBadge">3</div>
+              <div class="camera-hud-bar">
+                <button type="button" class="hud-circle-btn" id="switchCameraBtn" title="Cambiar cámara">🔄</button>
+                <button type="button" class="shutter-ring" id="captureBtn" title="Capturar" aria-label="Capturar fotografía"></button>
+                <button type="button" class="hud-pill-btn" id="timerCaptureBtn">⏱ 3s</button><button type="button" class="hud-circle-btn" id="personCamCancel" aria-label="Cerrar cámara" title="Cerrar cámara">×</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="uploadModeWrap" class="stage-container hidden">
+            <label class="empty-dropzone interactive-drop" for="personInput" id="uploadZone">
+              <div class="icon-ring">↑</div>
+              <h4>Arrastra tu foto aquí</h4>
+              <p>O haz clic para seleccionar una imagen desde tu dispositivo</p>
+              <span class="format-chip">JPG · PNG · WEBP (Máx. 8 MB)</span>
+              <input type="file" id="personInput" accept="image/png,image/jpeg,image/webp" />
+            </label>
+          </div>
+
+          <div id="modelModeWrap" class="stage-container hidden">
+            <div class="preset-models-box">
+              <div class="preset-models-grid">
+                <button type="button" class="preset-model-card" data-model-name="Modelo Editorial" data-model-src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=85">
+                  <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=500&q=80" alt="Modelo Editorial" />
+                  <span>Editorial</span>
+                </button>
+                <button type="button" class="preset-model-card" data-model-name="Modelo Casual" data-model-src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=85">
+                  <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=500&q=80" alt="Modelo Casual" />
+                  <span>Casual</span>
+                </button>
+                <button type="button" class="preset-model-card" data-model-name="Modelo Urbano" data-model-src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=85">
+                  <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=500&q=80" alt="Modelo Urbano" />
+                  <span>Urbano</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="media-stage light-estudio hidden" id="photoPreviewWrap" style="cursor:default;touch-action:auto;">
+            <div class="photo-pan-wrap" style="transform:none;">
+              <img id="photoPreview" alt="Vista previa de tu fotografía" />
+            </div>
+            <span class="stage-tag" id="photoReadyTag">Foto lista ✓</span>
+            <button type="button" class="stage-action-pill" id="retakePhotoBtn">↻ Cambiar fotografía</button>
+          </div>
+
+          <p class="status-bar camera-local-status" id="personCameraStatus" role="status" aria-live="polite"></p><canvas id="captureCanvas" class="hidden"></canvas>
+          <div class="card-foot-note">🔒 Tu foto se usa únicamente para generar tu prueba virtual.</div>
+        </article>
+
+        <article class="bento-card garment-workspace" id="elige-prenda">
+          <div class="card-head"><div class="head-left"><span class="step-badge">02</span><div><h3>Tu prenda</h3><p>Elige de la colección, sube una foto o usa la cámara</p></div></div></div>
+          <div class="segmented-control garment-tabs"><button type="button" class="seg-btn active" id="garmentCollectionTab" aria-pressed="true">✦ Colección</button><button type="button" class="seg-btn" id="garmentUploadTab" aria-pressed="false">↑ Subir foto</button><button type="button" class="seg-btn" id="garmentCameraTab" aria-pressed="false">📷 Cámara</button></div>
+          <div id="atelierCollection" class="atelier-collection">
+            <div class="atelier-collection-top"><div><span class="atelier-kicker">THE MODIA EDIT</span><strong>Elige tu próxima prenda</strong></div><span id="atelierCount" class="atelier-count">20 prendas</span></div>
+            <label class="atelier-search"><span aria-hidden="true">⌕</span><input type="search" id="atelierSearch" placeholder="Busca una prenda…" aria-label="Buscar en la colección"></label>
+            <div class="atelier-filters" id="atelierFilters" aria-label="Filtrar prendas"></div>
+            <div id="atelierGrid" class="atelier-grid" tabindex="0" role="region" aria-label="Prendas de la colección. Movimiento automático; usa el cursor a los lados o desplázate con el teclado"></div>
+            <div class="atelier-scroll-hint">Mueve el cursor a los lados para explorar la colección <span aria-hidden="true">↔</span></div>
+          </div>
+          <div id="garmentStageShell" class="garment-stage-shell hidden">
+            <label class="empty-dropzone interactive-drop" id="garmentDrop" for="garmentInput"><div class="icon-ring">↑</div><h4>Sube tu prenda</h4><p>Fotografía de frente, con buena luz y fondo limpio.</p><span class="format-chip">JPG · PNG · WEBP</span><input type="file" id="garmentInput" accept="image/png,image/jpeg,image/webp"></label>
+            <div class="empty-dropzone hidden" id="garmentCamStart"><div class="icon-ring">📷</div><h4>Fotografía tu prenda</h4><p>Encuadra la prenda completa.</p><button type="button" class="btn-primary-modern" id="garmentCamOpen">Activar cámara</button></div>
+            <div class="camera-stage hidden" id="garmentCamStage"><video id="garmentVideo" autoplay playsinline muted></video><div class="camera-hud-bar"><button type="button" class="hud-pill-btn" id="garmentSnap">Capturar foto</button><button type="button" class="hud-pill-btn" id="garmentCancel">Cancelar</button></div></div>
+            <div class="media-stage hidden" id="customGarmentPreview"><div class="photo-pan-wrap"><img id="customGarmentImage" alt="Prenda seleccionada"></div><span class="stage-tag" id="customGarmentName">Mi prenda</span><div class="garment-preview-actions"><button type="button" class="mini-btn" id="changeCustomGarment">Cambiar</button><button type="button" class="mini-btn danger" id="removeCustomGarment">Quitar</button></div></div>
+          </div>
+          <p class="status-bar" id="garmentStatus" role="status"></p>
+          <div class="atelier-selected" id="atelierSelected" aria-live="polite"><img id="fxSelectedThumb" hidden alt="" width="48" height="60"><div class="atelier-selected-copy"><span class="atelier-kicker">TU SELECCIÓN</span><strong id="atelierSelectedName">Todavía no elegiste una prenda</strong><small id="atelierSelectedPrice">Toca una prenda para probarla.</small></div><button type="button" id="atelierClear" class="hidden">Quitar</button></div>
+        </article>
+        <!-- Columna 3: Visor de Foto con Tipo de Luz, Zoom y Descarga PNG -->
+        <article class="bento-card studio-result">
+          <div class="card-head">
+            <div class="head-left">
+              <span class="step-badge">03</span>
+              <div>
+                <h3>Resultado con IA</h3>
+                <p>Ajusta el encuadre, compara y descarga en PNG</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="atelier-result-layout"><div class="atelier-result-visual">
+          <div class="result-mode-label"><span class="result-dot"></span><span id="perspectiveTitle">Vista previa del look</span></div>
+          <div class="media-stage light-estudio" id="viewerStage" aria-label="Visor interactivo de fotografía y look">
+            <div class="stage-light-overlay" aria-hidden="true"></div><div class="atelier-scan" aria-hidden="true"><i></i><span>MODIA / CREANDO TU LOOK</span></div>
+
+            <div class="empty-state-center" id="viewerPlaceholder">
+              <div class="spark-emblem">✦</div>
+              <h4>Tu nuevo look empieza aquí</h4>
+              <p>Añade tu foto y una prenda para generar el resultado.</p>
+            </div>
+
+            <div class="photo-pan-wrap hidden" id="photoPanWrap">
+              <img id="viewerImage" alt="Fotografía o look en visor" />
+            </div>
+          </div>
+          <section class="perspective-strip" aria-label="Perspectivas del look">
+            <div class="perspective-heading"><span>EL LOOK / TRES PERSPECTIVAS</span><span id="perspectiveCount">0 / 3</span></div>
+            <div class="perspective-options" role="group" aria-label="Elegir perspectiva">
+              <button type="button" data-perspective="front" aria-pressed="true" disabled><span class="perspective-thumb"><svg viewBox="0 0 42 58" fill="none" aria-hidden="true"><circle cx="21" cy="8" r="5"/><path d="M17 16L10 20 7 37M25 16l7 4 3 17M17 16h8l3 18-3 7v14m-8-39-3 18 3 7v14M17 41h8"/></svg><img alt="" hidden></span><span>01 · Frontal</span><small>Vista base</small></button>
+              <button type="button" data-perspective="side" aria-pressed="false" disabled><span class="perspective-thumb"><svg viewBox="0 0 42 58" fill="none" aria-hidden="true"><path d="M20 13a5 5 0 1 1 5-6l3 4-3 1-1 4m-6 0c-4 4-5 12-3 20l5 6-1 13m5-39c5 5 5 13 3 20l-3 6v13M20 20l1 17"/></svg><img alt="" hidden></span><span>02 · Lateral</span><small>Por generar</small></button>
+              <button type="button" data-perspective="back" aria-pressed="false" disabled><span class="perspective-thumb"><svg viewBox="0 0 42 58" fill="none" aria-hidden="true"><circle cx="21" cy="8" r="5"/><path d="M17 16L10 20 7 37M25 16l7 4 3 17M17 16h8l3 18-3 7v14m-8-39-3 18 3 7v14M17 41h8M21 18v16m-5-15 5 5 5-5"/></svg><img alt="" hidden></span><span>03 · Posterior</span><small>Por generar</small></button>
+            </div>
+            <p id="perspectiveStatus" role="status" aria-live="polite">Usa una fotografía frontal para la vista base. Genera el look para habilitar las otras perspectivas.</p>
+            <button type="button" id="generateAllViews" class="perspective-generate" disabled>Generar vistas lateral y posterior ↗</button>
+            <p class="perspective-note">Las vistas lateral y posterior se generan realmente con IA a partir del look frontal; no son una captura 3D. Cada vista adicional consume créditos de FASHN.</p>
+          </section>
+          <div id="fxPolaroid" class="fx-polaroid" hidden><span>MODIA / ATELIER</span><strong>Tu estilo, tu momento.</strong><small>EDICIÓN PERSONAL</small></div>
+
+          </div><div class="atelier-result-controls">
+          <div class="atelier-result-intro"><span class="atelier-kicker">THE FINAL LOOK / 03</span><h4>Tu estilo, <em>revelado.</em></h4><p>Ajusta el encuadre, genera tu look y descubre una presentación más editorial y sofisticada.</p></div>
+
+          <!-- Controles de Zoom (- / + / 100% / Slider / Rueda / Arrastre) -->
+          <div class="zoom-toolbar">
+            <label class="zoom-slider-group">
+              <span>Zoom</span>
+              <input type="range" id="zoomSlider" min="75" max="200" value="100" />
+              <strong id="zoomLabel">100%</strong>
+            </label>
+            <div class="zoom-btns">
+              <button type="button" class="zoom-step-btn" id="zoomOutBtn" title="Alejar">−</button>
+              <button type="button" class="zoom-step-btn" id="zoomInBtn" title="Acercar">+</button>
+              <button type="button" class="zoom-step-btn" id="zoomResetBtn" title="Restablecer zoom y posición">100%</button>
+            </div>
+          </div>
+
+          <label class="ai-consent"><input type="checkbox" id="aiConsent"> Autorizo enviar mis imágenes al proveedor FASHN para generar el look y, si las solicito, sus perspectivas adicionales. Tengo permiso para utilizarlas.</label>
+          <button type="button" class="btn-primary-modern" id="tryButton" disabled>
+            <span>✦ Generar look con IA</span>
+          </button>
+
+          <div id="fxProgress" class="fx-progress" hidden role="status" aria-live="polite"><div class="fx-progress-top"><span id="fxProgressTitle">ATELIER · EN PROCESO</span><span id="fxElapsed">0 s</span></div><div class="fx-progress-track" role="progressbar" aria-label="Generación en curso, duración variable"><i></i></div><p id="fxProgressText">Preparando tus imágenes…</p></div>
+          <button type="button" class="btn-download-png" id="downloadPngBtn" disabled>
+            <span>↓ Descargar foto en PNG</span>
+          </button>
+
+          <div class="mx-actions mx-result-actions"><button type="button" id="mxCompare" disabled>◐ Antes / después</button></div><p class="status-bar" id="statusMessage" role="status">Paso 1: Sube tu foto, activa la cámara o elige una modelo.</p>
+        </div></div></article>
+      </div>
+
+      <!-- Catálogo de Prendas -->
+      </section>
+    <section class="collection-section" aria-label="Colección de moda">
+      <div class="bento-card wardrobe-box" id="catalogo">
+        <div class="wardrobe-top">
+          <div>
+            <span class="eyebrow-tag">03 / LA COLECCIÓN</span>
+            <h3>La colección de moda</h3><p class="collection-intro">Explora las piezas, descubre nuevas combinaciones y encuentra tu próxima inspiración.</p>
+          </div>
+
+          <div class="wardrobe-controls">
+            <div class="search-input-wrap">
+              <span>🔍</span>
+              <input type="search" id="garmentSearch" placeholder="Buscar vestido, blazer, jeans..." />
+            </div>
+            <div class="selected-pill" id="selectedInfo">Ninguna prenda seleccionada</div>
+            <button type="button" id="clearCatalogSelection" class="catalog-clear" disabled>✕ Deseleccionar</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="categoryTabs">
+          <button type="button" class="filter-chip active" data-category="Todos">Todas</button>
+          <button type="button" class="filter-chip" data-category="Vestidos">Vestidos</button>
+          <button type="button" class="filter-chip" data-category="Tops">Tops</button>
+          <button type="button" class="filter-chip" data-category="Abrigos">Abrigos</button>
+          <button type="button" class="filter-chip" data-category="Pantalones">Pantalones</button>
+          <button type="button" class="filter-chip" data-category="Faldas">Faldas</button>
+          <button type="button" class="filter-chip" data-category="Propuestas">Propuestas</button>
+        </div>
+
+        <div class="catalog-proposal-upload">
+          <div class="proposal-copy">
+            <span class="proposal-badge">PROPUESTAS DEL CLIENTE</span>
+            <strong>Sube imágenes de prendas para pedidos</strong>
+            <small>Las propuestas quedarán guardadas en este catálogo dentro de tu navegador.</small>
+          </div>
+          <label class="proposal-upload-btn" for="catalogProposalInput">
+            <span>＋ Añadir propuestas</span>
+            <small>JPG · PNG · WEBP · múltiple</small>
+            <input type="file" id="catalogProposalInput" accept="image/png,image/jpeg,image/webp" multiple />
+          </label>
+        </div>
+
+        <div class="garment-grid" id="garmentGrid"></div>
+
+
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section class="section" id="como-funciona">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow-tag">04 / TU EXPERIENCIA</span>
+          <h2>Cómo <span>funciona</span></h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <div class="p-num">01</div>
+          <h3>Cámara o foto</h3>
+          <p>Captura tu foto de cuerpo completo con la cámara, sube un archivo o elige una modelo de estudio.</p>
+        </article>
+        <article class="process-card">
+          <div class="p-num">02</div>
+          <h3>Elige tu look</h3>
+          <p>Selecciona cualquier prenda del catálogo o carga tu propia prenda para generar la vista previa.</p>
+        </article>
+        <article class="process-card">
+          <div class="p-num">03</div>
+          <h3>Ajusta luz, zoom y descarga PNG</h3>
+          <p>Haz zoom, arrastra para inspeccionar, compara el antes y después y descarga tu imagen en formato PNG.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <aside id="shopTour" class="shop-tour" hidden aria-label="Recorrido de la tienda"><div class="tour-top"><span id="tourCount"></span><button id="tourClose" aria-label="Cerrar recorrido">×</button></div><div class="tour-progress"><i id="tourProgress"></i></div><h3 id="tourTitle"></h3><p id="tourText" aria-live="polite"></p><div class="tour-actions"><button id="tourPrev">Anterior</button><button id="tourNext">Siguiente →</button></div></aside>
+  <button type="button" id="tourStart" class="tour-start" hidden>✧ Recorrido guiado</button>
+
+  <footer class="modern-footer">
+    <a class="brand marca-pie" href="#inicio" aria-label="ModIA, volver al inicio">
+      <img src="assets/marca/logo-transparente.png" alt="MOD IA — Moda inteligente" width="1168" height="1049" loading="lazy">
+    </a>
+    <div class="footer-signature"><strong>El arte de vestir tu esencia.</strong><span>© 2026 ModIA · Moda e innovación</span></div>
+    <a href="#inicio">Subir ↑</a>
+  </footer>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <dialog id="garmentLightbox" class="garment-lightbox" aria-labelledby="garmentLightboxTitle">
+    <div class="lightbox-head"><div><h3 id="garmentLightboxTitle"></h3><span id="garmentLightboxPrice"></span></div><button type="button" id="closeGarmentLightbox" aria-label="Cerrar vista ampliada">✕</button></div>
+    <img id="garmentLightboxImage" alt="" />
+    <div id="mxLabel" class="mx-label"></div><button type="button" id="lightboxSelect" class="btn-primary-modern">Seleccionar prenda</button>
+  </dialog>
+  <dialog id="mxDialog" class="mx-dialog" aria-labelledby="mxDialogTitle"><div class="mx-dialog-head"><h3 id="mxDialogTitle"></h3><button type="button" id="mxClose" aria-label="Cerrar">×</button></div><div id="mxDialogBody"></div></dialog>
+  <dialog id="circleViewer" class="circle-viewer" aria-labelledby="circleViewerTitle">
+    <div class="circle-viewer-head"><span id="circleViewerTitle">Inspiración ModIA</span><button type="button" id="circleClose" aria-label="Cerrar imagen">×</button></div>
+    <div class="circle-viewer-image"><img id="circleLarge" alt=""></div>
+    <div class="circle-viewer-foot"><button type="button" id="circleViewPrev" aria-label="Foto anterior">←</button><span id="circleViewerNote"></span><button type="button" id="circleViewNext" aria-label="Foto siguiente">→</button></div>
+  </dialog>
+  <script src="js/script.js"></script>
+  <script src="js/experiencia.js"></script>
+  <script src="js/atelier-effects.js"></script>
+  <script src="js/circle-editorial.js"></script>
+  <script src="js/editorial-global.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+MODIA | ACTIVACIÓN DE IA REAL
+1. Instala Node.js 22 o posterior: https://nodejs.org/
+2. Utiliza tu cuenta y clave de https://app.fashn.ai/api. Cada resultado v1.6 cuesta 1 crédito según la documentación.
+3. Copia .env.example como .env (o ejecuta INICIAR_MODIA.bat una vez). Abre .env con Bloc de notas y escribe FASHN_API_KEY=tu_clave. No compartas este archivo ni la clave.
+4. Ejecuta INICIAR_MODIA.bat. Si la página tarda en abrir, recarga http://localhost:3000. También puedes ejecutar node --env-file=.env server.mjs en la terminal.
+5. Elige foto personal y prenda, acepta el aviso de procesamiento y pulsa Generar look con IA.
+El servidor local envía las imágenes a FASHN; las solicitudes pueden generar cargos. El modelo v1.6 admite ropa, no accesorios. Los resultados son aproximaciones visuales, no mediciones de talla. Consulta las condiciones de privacidad del proveedor antes de usar fotos personales. No se guardan imágenes en el servidor local. Las propuestas del catálogo siguen guardadas en el navegador.
+Este servidor es para pruebas locales, no para publicación abierta: antes de desplegar, añade autenticación, límites por usuario, HTTPS y controles de gasto y privacidad. La clave permanece en el servidor.
+Documentación: https://docs.fashn.ai/api-reference/tryon-v1-6
+
+CÁMARA: abre http://localhost:3000 con INICIAR_MODIA.bat. En Chrome permite Cámara cuando se solicite; si está bloqueada, revisa el icono de configuración del sitio junto a la dirección y los permisos de cámara de Windows. Cierra otras aplicaciones que usen la cámara. La foto capturada se guarda como JPG y puede enviarse a FASHN con el consentimiento. Para actualizar una instalación anterior, copia su archivo .env privado al nuevo proyecto o configura la clave otra vez. Nunca publiques .env.
+
+
+PERSPECTIVAS · PASO 3
+Genera primero el look con una foto frontal. Después pulsa Lateral o Posterior, o el botón para generar ambas. Cada vista adicional utiliza el modelo experimental edit de FASHN (fast, 1k: 1 crédito por imagen según documentación consultada). Se conserva el resultado base y las vistas en memoria mientras no cambies la selección. Los ángulos son estimaciones, no capturas reales ni un modelo 3D. La parte trasera de una prenda que no se ve en la foto puede diferir de la real. Descarga la vista seleccionada en PNG original. En publicación, cada llamada cuenta para el límite diario existente. Requiere la misma clave de FASHN y acceso al modelo edit.
+https://docs.fashn.ai/api-reference/edit

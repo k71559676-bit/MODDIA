@@ -1,0 +1,36 @@
+MODIA — CATÁLOGO ACTUALIZADO CON PRENDAS EN PERCHERO
+
+INSTALACIÓN
+1. Descomprime el ZIP completo.
+2. Ejecuta INICIAR_MODIA.bat.
+3. Abre http://localhost:3000 si no se abre automáticamente.
+
+CAMBIOS DEL CATÁLOGO
+- Se reemplazaron las imágenes remotas anteriores por las 20 imágenes proporcionadas.
+- Los PNG están dentro de assets/catalogo/.
+- Todas las imágenes tienen transparencia real y lienzo uniforme de 512 x 640 px.
+- Se conserva la proporción de cada prenda; no se estira ni se recorta.
+- El catálogo presenta una sola percha por producto y un riel horizontal.
+- Se añadieron filtros para Faldas y se retiró el filtro Accesorios, porque la nueva colección contiene prendas.
+- Se mantienen selección de prendas, ampliación, búsqueda, filtros y probador.
+
+NOTA
+Las 20 imágenes se muestran como productos aislados, sin modelos ni fondos. Los precios mostrados son los valores de catálogo definidos en el proyecto; puedes modificarlos en js/script.js dentro del arreglo `garments`.
+
+CONFIGURACIÓN DE IA
+La clave FASHN debe configurarse de forma privada en .env, siguiendo LEEME_IA.txt. Nunca publiques .env ni compartas tu clave API.
+
+AJUSTE VISUAL: se añadió un gancho de madera individual y visible sobre cada prenda del carrusel, suspendido del riel. Se dibuja en el contenedor del producto para que aparezca también en los elementos duplicados del carrusel infinito.
+
+
+CONTROL DEL CARRUSEL
+- El carrusel ocupa todo el ancho de la pantalla, de esquina a esquina.
+- Mueve el cursor hacia el lado izquierdo para desplazar las prendas hacia la derecha.
+- Mueve el cursor hacia el lado derecho para desplazarlas hacia la izquierda.
+- En el centro, el movimiento se detiene.
+- También puedes arrastrar el carrusel con el ratón o con el dedo.
+
+
+ACTUALIZACIÓN — VOZ Y PERCHERO
+La bienvenida prioriza voces femeninas en español (naturales si están disponibles). Si no reconoce una, reproduce un MP3 femenino sintético incluido en assets/ui, sin depender de internet. La reproducción se inicia al pulsar Descubrir la boutique.
+El perchero del paso 2 se desplaza automáticamente; sitúa el cursor a la derecha o izquierda para avanzar o retroceder, y al centro para detenerlo. Puedes usar el desplazamiento táctil o el teclado. Respeta la preferencia de movimiento reducido del sistema.

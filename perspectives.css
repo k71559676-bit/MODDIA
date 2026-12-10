@@ -1,0 +1,37 @@
+/* ModIA / editorial · visor de perspectivas */
+#probador .result-mode-label{background:transparent!important;border-bottom:1px solid var(--ed-line);border-radius:0!important;padding:0 0 12px;color:var(--ed-accent)!important;letter-spacing:.035em}
+.perspective-strip{margin:18px 0 6px;padding:15px 0 0;border-top:1px solid var(--ed-line);min-width:0}
+.perspective-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;font:700 10px/1.4 Manrope,system-ui,sans-serif;letter-spacing:.13em;color:var(--ed-accent)}
+.perspective-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.perspective-options button{display:grid;grid-template-rows:auto auto auto;justify-items:center;gap:5px;min-width:0;padding:0 0 9px;border:0;border-bottom:1px solid var(--ed-line);border-radius:0;background:transparent;color:var(--ed-text);font:600 12px/1.4 Manrope,system-ui,sans-serif;cursor:pointer;transition:color .25s,border-color .25s}
+.perspective-options button[aria-pressed=true]{border-bottom:2px solid var(--ed-accent);color:var(--ed-accent)}
+.perspective-options button:disabled{opacity:.55;cursor:not-allowed}
+.perspective-thumb{display:grid;place-items:center;overflow:hidden;width:100%;height:clamp(75px,10vw,130px);background:#33263d66;border-radius:3px;transition:background .25s}
+.perspective-thumb svg{width:35px;height:50px;stroke:#ba9fcb;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.perspective-thumb img{display:block;width:100%;height:100%;object-fit:contain;min-height:0;transition:transform .35s}
+.perspective-thumb img[hidden],.perspective-thumb svg[hidden]{display:none!important}
+.perspective-options button:hover:not(:disabled) .perspective-thumb{background:#4b365b}
+.perspective-options button:hover:not(:disabled) img{transform:scale(1.04)}
+.perspective-options small,.perspective-note,#perspectiveStatus{font:500 11px/1.55 Manrope,system-ui,sans-serif;color:var(--ed-muted)}
+#perspectiveStatus{margin:12px 0 8px;min-height:18px}
+.perspective-generate{border:1px solid var(--ed-line);border-radius:99px;background:transparent;color:var(--ed-accent);padding:9px 14px;cursor:pointer;font:700 12px/1.5 Manrope,system-ui,sans-serif}
+.perspective-generate:hover:not(:disabled){border-color:var(--ed-accent);background:var(--ed-panel)}.perspective-generate:disabled{opacity:.45;cursor:not-allowed}
+.perspective-note{margin:9px 0 0}
+#viewerStage.perspective-reveal #viewerImage{animation:modiaAngleReveal .45s ease both}@keyframes modiaAngleReveal{from{opacity:0;translate:12px 0}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){#viewerStage.perspective-reveal #viewerImage{animation:none}.perspective-thumb img{transition:none}}body.fx-off #viewerStage.perspective-reveal #viewerImage{animation:none}
+@media(max-width:520px){.perspective-options{gap:7px}.perspective-options button{font-size:11px}.perspective-options small{font-size:10px}}
+
+
+.perspective-options button{position:relative;transform:translateY(0);transition:color .25s,border-color .25s,transform .25s,filter .25s}
+.perspective-options button:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.04)}
+.perspective-options button[aria-pressed=true]{box-shadow:inset 0 -1px 0 0 transparent}
+.perspective-options button[data-state=active] .perspective-thumb{background:linear-gradient(180deg,#42304f,#2f2238);box-shadow:0 8px 22px #0d071444,inset 0 0 0 1px #baa4cb55}
+.perspective-options button[data-state=ready] .perspective-thumb{background:#3a2b46}
+.perspective-options button[data-state=loading] .perspective-thumb{position:relative;overflow:hidden;background:#3a2b46}
+.perspective-options button[data-state=loading] .perspective-thumb::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 0,transparent 28%,#ffffff22 45%,transparent 62%,transparent 100%);transform:translateX(-130%);animation:modiaThumbSweep 1.2s ease-in-out infinite}
+.perspective-options button[data-state=active] img{transform:scale(1.03)}
+#viewerStage.perspective-reveal #viewerImage{animation:modiaAngleReveal .52s cubic-bezier(.2,.8,.2,1) both}
+@keyframes modiaAngleReveal{0%{opacity:0;transform:translateX(18px) scale(.985)}65%{opacity:1;transform:translateX(-6px) scale(1.01)}100%{opacity:1;transform:translateX(0) scale(1)}}
+@keyframes modiaThumbSweep{to{transform:translateX(130%)}}
+@media(prefers-reduced-motion:reduce){.perspective-options button{transition:none}.perspective-options button:hover:not(:disabled){transform:none}.perspective-options button[data-state=loading] .perspective-thumb::after{animation:none}}
+body.fx-off .perspective-options button{transition:none} body.fx-off .perspective-options button:hover:not(:disabled){transform:none} body.fx-off .perspective-options button[data-state=loading] .perspective-thumb::after{animation:none}

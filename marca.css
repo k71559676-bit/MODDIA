@@ -1,0 +1,12 @@
+/* MODIA · Marca transparente: blanco perla y lavanda sobre el tema oscuro. */
+.topbar .brand-modia{display:flex;flex:0 0 auto;align-items:center;justify-content:center;min-width:0;gap:0;}
+.topbar .brand-modia,.topbar .brand-modia .brand-logo,#boutiqueEntrance #boutiqueTitle.marca-bienvenida,.modern-footer .marca-pie{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;outline:0;}
+.topbar .brand-modia .brand-logo{display:block;width:auto;height:74px;max-width:115px;object-fit:contain;object-position:center;box-sizing:border-box;}
+#boutiqueEntrance #boutiqueTitle.marca-bienvenida{display:block;width:fit-content;max-width:100%;margin:0 0 14px;line-height:1;letter-spacing:normal;text-shadow:none;}
+#boutiqueEntrance #boutiqueTitle.marca-bienvenida img{display:block;width:auto;height:clamp(110px,23dvh,210px);max-width:min(100%,310px);object-fit:contain;}
+.modern-footer .marca-pie{display:block;flex:none;}
+.modern-footer .marca-pie img{display:block;width:auto;height:100px;object-fit:contain;max-width:120px;}
+.topbar .brand-modia .brand-logo,#boutiqueEntrance #boutiqueTitle.marca-bienvenida img,.modern-footer .marca-pie img{background:transparent!important;filter:url(#modiaLogoLight);}
+.topbar .brand-modia:focus-visible,.modern-footer .marca-pie:focus-visible{outline:2px solid #e1c9f6;outline-offset:5px;}
+@media(max-width:760px){.topbar .brand-modia .brand-logo{height:54px;max-width:80px}.topbar .brand-modia{margin-right:auto}.modern-footer .marca-pie img{height:75px}}
+@media(max-height:650px){#boutiqueEntrance #boutiqueTitle.marca-bienvenida{margin-bottom:8px}#boutiqueEntrance #boutiqueTitle.marca-bienvenida img{height:clamp(76px,19dvh,125px)}}
